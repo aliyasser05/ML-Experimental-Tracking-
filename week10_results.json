@@ -1,0 +1,46 @@
+{
+  "hardware": {
+    "os": "Windows-11-10.0.26300-SP0",
+    "cpu": "Intel64 Family 6 Model 183 Stepping 1, GenuineIntel",
+    "cpu_threads": 20,
+    "python": "3.13.0",
+    "torch": "2.15.0+cpu",
+    "cuda_available": false,
+    "gpu": "none (no CUDA GPU detected)"
+  },
+  "champion": "logreg-baseline",
+  "repeats": 7,
+  "training_sec_median": {
+    "sklearn_full_pipeline_cpu": 0.01688319999811938,
+    "sklearn_model_only_cpu": 0.004734499998448882,
+    "torch_cpu": 0.11547470000004978
+  },
+  "performance": {
+    "sklearn_cpu": {
+      "roc_auc": 0.8829320987654321,
+      "f1": 0.7794871794871795
+    },
+    "torch_cpu": {
+      "roc_auc": 0.8825617283950618,
+      "f1": 0.7794871794871795
+    }
+  },
+  "inference_total_sec": {
+    "sklearn_cpu": {
+      "1": 0.10647690000041621,
+      "32": 0.0039015000002109446,
+      "512": 0.00023839999994379468,
+      "2000": 0.00010230000043520704
+    },
+    "torch_cpu": {
+      "1": 0.023554900002636714,
+      "32": 0.0006811000021116342,
+      "512": 6.610000127693638e-05,
+      "2000": 2.7099998987978324e-05
+    }
+  },
+  "cost": {
+    "train_cpu_sklearn_usd": 5.4709777759853745e-08,
+    "predict_cpu_usd_per_row": 5.910666691811962e-13
+  }
+}
